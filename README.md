@@ -2,7 +2,7 @@
 
 # ReoLauncher
 
-A fast, open-source Minecraft launcher — one-click instances, curated mod bundles, and built-in cosmetics.
+The official launcher for ReoMc — one-click instances, curated mods, cosmetics, and ranks, all in one place.
 
 **[Download for Windows](https://github.com/drako1k/ReoLauncher-Update/releases/latest)**
 
@@ -12,13 +12,13 @@ A fast, open-source Minecraft launcher — one-click instances, curated mod bund
 
 Grab the latest `ReoLauncher_x.x.x_windows_x86_64.exe` from the [latest release](https://github.com/drako1k/ReoLauncher-Update/releases/latest) and run it. The launcher updates itself automatically on startup — install once, never think about it again.
 
-## Features
+## What you get
 
-- **One-click instances** — modded lines from 1.8.9 through the latest versions, provisioned automatically on first run
-- **ReoClient** — the bundled client modpack: performance and quality-of-life mods, pre-configured
-- **Cosmetics and ranks** — capes, emotes, and tier badges, managed server-side and synced in-game
-- **Auto-updates** — every release is cryptographically signed; the launcher verifies before installing
-- **Microsoft account login** — no passwords stored, standard OAuth flow
+- **One-click instances** — modded lines from 1.8.9 through the latest versions, ready on first run
+- **ReoClient** — the bundled client: performance and quality-of-life mods, pre-configured for ReoMc
+- **Cosmetics and ranks** — capes, emotes, and tier badges that show up in-game
+- **Auto-updates** — the launcher keeps itself current; every update is verified before it installs
+- **Microsoft account login** — no passwords stored, standard sign-in flow
 
 ## Requirements
 
@@ -29,4 +29,4 @@ Everything else — Java runtimes, game files, mods — is downloaded and manage
 
 ## Support
 
-Issues and questions: contact the community server owner. This repository hosts releases and update manifests only.
+Issues and questions: reach out in the ReoMc Discord.
